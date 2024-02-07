@@ -1,5 +1,5 @@
 Welcome to the Parrallel-Processing-with-Ray wiki!
-# Parrallel Processing with CPU```````
+# Parrallel Processing with CPU
 
 from tensorflow.keras.layers import Dense, Input, BatchNormalization, Dropout
 from tensorflow.keras.callbacks import EarlyStopping
@@ -19,6 +19,7 @@ house_price_data['date'] = pd.to_datetime(house_price_data['date']).map(pd.Times
 
 # Create the feature matrix X and target variable y
 X = house_price_data[['Area', 'Bedrooms', 'Location', 'Condition', 'Ybuilt', 'Grade', 'Floors', 'View', 'Waterfront', 'sqft_living', 'yr_renovated', 'sqft_basement', 'sqft_above', 'sqft_living15', 'sqft_lot15', 'date']]
+
 y = house_price_data['Price']
 
 # Standardize features
